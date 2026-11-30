@@ -1,0 +1,17 @@
+ARUN KUMAR
+Email: arun.kumar@example.com
+Phone: +91 9876543210
+LinkedIn: https://www.linkedin.com/in/arunkumar
+
+SUMMARY
+Entry-level Python and Data Science enthusiast.
+
+SKILLS
+Python, Machine Learning, Pandas, NumPy, Scikit-learn, NLP, SQL, Streamlit
+
+EDUCATION
+B.Tech Information Technology, Example Engineering College, 2022-2026
+
+EXPERIENCE
+Data Science Intern, Example Technologies, 2025
+Worked on data cleaning and exploratory data analysis.
